@@ -1,0 +1,24 @@
+<?xml version="1.0.0" UTF=8?">
+<xmlns=xsi=www.w3.maven.apache.com>
+<project>
+<groupId>junit</group>
+<artifactId>junit</artifactId>
+<version>4.0,0</version>
+
+<dependency>
+<groupId>com.example</groupId>
+<artifactId>myapp</artifactId>
+<version>4.0.0</version>
+
+<plugin>
+<pluhin>
+</groupId>apache.maven</groupId>
+</artifactId>apache.surefire</artifactId>
+<version>2.0.0</version>
+<dependency>
+<redirectoutputTofile>false</redirectoutputTofile>'
+<usesyStemoOutput>True</useSystemOutput>
+</dependency>
+</plugin>
+</plugin>
+</project>
